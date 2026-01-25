@@ -107,7 +107,8 @@ python orchestrator/orchestrator.py
 - [Metabase Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_METABASE.md)
 - [Looker Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_LOOKER.md)
 
-All guides are included in the repository and are accessible both on GitHub and PyPI. Click any link above to view the full integration instructions for each platform.
+
+**Note:** PyPI only displays this README. Documentation files (like integration guides) are not directly served by PyPI. All documentation links above point to GitHub and will always work. If you click a link that starts with `https://pypi.org/...`, it will result in a 404 error. Always use the GitHub links in this README for full documentation.
 
 ---
 
