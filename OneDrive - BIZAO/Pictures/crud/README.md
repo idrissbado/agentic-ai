@@ -98,13 +98,14 @@ python orchestrator/orchestrator.py
 ---
 
 
+
 ## 📖 Documentation
 
-- [Install Guide](DEPLOY_AUTONOMOUS_BI.md)
-- [Power BI Integration](INTEGRATION_BI.md)
-- [React/Next.js Integration](INTEGRATION_REACT_NEXTJS.md)
-- [Metabase Integration](INTEGRATION_METABASE.md)
-- [Looker Integration](INTEGRATION_LOOKER.md)
+- [Install Guide](https://github.com/idrissbado/agentic-ai/blob/master/DEPLOY_AUTONOMOUS_BI.md)
+- [Power BI Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_BI.md)
+- [React/Next.js Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_REACT_NEXTJS.md)
+- [Metabase Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_METABASE.md)
+- [Looker Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_LOOKER.md)
 
 All guides are included in the repository and are accessible both on GitHub and PyPI. Click any link above to view the full integration instructions for each platform.
 
