@@ -1,0 +1,8 @@
+
+name,region,date,sales,profit
+Alpha,North,2023-01-01,12000,3500
+Beta,South,2023-01-01,15000,4200
+Gamma,East,2023-01-01,9000,2100
+Alpha,North,2023-02-01,13500,4000
+Beta,South,2023-02-01,16000,4500
+Gamma,East,2023-02-01,9500,2300
