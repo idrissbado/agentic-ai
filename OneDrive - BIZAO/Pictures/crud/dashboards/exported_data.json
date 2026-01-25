@@ -1,0 +1,5 @@
+[
+  {"name": "A", "sales": 100, "profit": 30},
+  {"name": "B", "sales": 200, "profit": 50},
+  {"name": "C", "sales": 150, "profit": 40}
+]

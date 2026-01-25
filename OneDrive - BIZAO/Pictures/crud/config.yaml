@@ -1,0 +1,17 @@
+# Agentic Autonomous BI Configuration
+
+azure:
+  tenant_id: "YOUR_TENANT_ID"
+  client_id: "YOUR_CLIENT_ID"
+  client_secret: "YOUR_CLIENT_SECRET"
+  group_id: "YOUR_POWERBI_GROUP_ID"
+
+data_source:
+  type: "csv"
+  path: "data/exemple.csv"
+
+integrations:
+  powerbi: true
+  looker: true
+  metabase: true
+  nextjs: true
