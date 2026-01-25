@@ -15,7 +15,7 @@ import os
 class DashboardAgent:
     def __init__(self, output_dir=None):
         # Dossier de sortie pour les dashboards
-        self.output_dir = output_dir or os.path.abspath(os.path.join(os.path.dirname(__file__), '../dashboards'))
+        self.output_dir = output_dir or os.path.join(os.path.dirname(__file__), '../dashboards')
         os.makedirs(self.output_dir, exist_ok=True)
 
     def export_data(self, df, base_name="exported_data"):

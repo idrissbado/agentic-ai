@@ -13,7 +13,7 @@ from powerbi.auth import PowerBIAuth
 from powerbi.api import PowerBIAgent
 
 # Chargement de la configuration YAML
-CONFIG_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), '../config.yaml'))
+CONFIG_PATH = os.path.join(os.path.dirname(__file__), '../config.yaml')
 with open(CONFIG_PATH, 'r', encoding='utf-8') as f:
     config = yaml.safe_load(f)
 
@@ -62,7 +62,7 @@ class Orchestrator:
         # self.powerbi_agent.create_dataset(dataset_json)
 
         # 8. Automatisation des intégrations BI depuis config.yaml
-        dashboards_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '../dashboards'))
+        dashboards_dir = os.path.join(os.path.dirname(__file__), '../dashboards')
         json_path = os.path.join(dashboards_dir, 'exported_data.json')
         csv_path = os.path.join(dashboards_dir, 'exported_data.csv')
         integrations = config.get('integrations', {})

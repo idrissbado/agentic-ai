@@ -11,7 +11,7 @@ def main():
     # Usage : python main.py [chemin_vers_fichier_donnees]
     if len(sys.argv) < 2:
         # Par défaut, utiliser le jeu de données exemple
-        data_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '../data/exemple.csv'))
+        data_path = os.path.join(os.path.dirname(__file__), '../data/exemple.csv')
         print(f"Aucun fichier de données spécifié. Utilisation du jeu d'exemple : {data_path}")
     else:
         data_path = sys.argv[1]

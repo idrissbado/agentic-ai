@@ -16,7 +16,7 @@ setup(
     ],
     python_requires='>=3.7',
     include_package_data=True,
-    url='https://github.com/idrissbado/agentic-dashboard-ai',
+    url='https://github.com/idrissbado/agentic-ai',
     classifiers=[
         'Programming Language :: Python :: 3',
         'License :: OSI Approved :: MIT License',

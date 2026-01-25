@@ -118,18 +118,31 @@ Pull requests, issues, and suggestions welcome!
 ---
 
 ## 🏆 License
-MIT
-- powerbi/ : authentification et API Power BI
-- orchestrator/ : coordination globale
-- data/ : sources de données
-- dashboards/ : exports et visuels
+MIT License
 
-## Extension
-- Ajoutez des connecteurs SQL, ERP, BigQuery, etc. dans DataAgent
-- Ajoutez des méthodes d’API Power BI dans powerbi/api.py
-- Ajoutez des analyses avancées dans AnalyticsAgent
+---
 
-## Auteur
-Idriss Bado
+## 📁 Project Structure
 
-Pour toute question ou contribution, contactez l’auteur.
+- `powerbi/` : Power BI authentication and API integration
+- `orchestrator/` : Main orchestration logic
+- `data/` : Data sources and connectors
+- `dashboards/` : Exported dashboards and visualizations
+- `agents/` : Modular agents (Planner, Data, Analytics, QA, Visualization, Integration)
+- `config.yaml` : Central configuration file
+- `requirements.txt` : Python dependencies
+- `README.md` : Project documentation
+
+---
+
+## 🧩 Extending
+
+- Add SQL, ERP, BigQuery connectors in `agents/data_agent.py`
+- Add new Power BI API methods in `powerbi/api.py`
+- Add advanced analytics in `agents/analytics_agent.py`
+
+---
+
+## 💬 Contact & Support
+
+For questions, issues, or contributions, please open an issue or pull request on GitHub, or contact the author via the profile link above.
