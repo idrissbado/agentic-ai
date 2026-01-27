@@ -2,3 +2,4 @@ pandas
 matplotlib
 requests
 openpyxl
+networkx  # Requirements for Scientist AI

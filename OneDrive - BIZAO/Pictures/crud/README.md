@@ -97,11 +97,12 @@ python orchestrator/orchestrator.py
 
 ## 📖 Documentation
 
+- [Install Guide](https://github.com/idrissbado/agentic-ai/blob/master/OneDrive%20-%20BIZAO/Pictures/crud/DEPLOY_AUTONOMOUS_BI.md)
 - [Install Guide](https://github.com/idrissbado/agentic-ai/blob/master/DEPLOY_AUTONOMOUS_BI.md)
-- [Power BI Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_BI.md)
-- [React/Next.js Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_REACT_NEXTJS.md)
-- [Metabase Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_METABASE.md)
-- [Looker Integration](https://github.com/idrissbado/agentic-ai/blob/master/INTEGRATION_LOOKER.md)
+ - [Power BI Integration](https://github.com/idrissbado/agentic-ai/blob/master/OneDrive%20-%20BIZAO/Pictures/crud/INTEGRATION_BI.md)
+ - [React/Next.js Integration](https://github.com/idrissbado/agentic-ai/blob/master/OneDrive%20-%20BIZAO/Pictures/crud/INTEGRATION_REACT_NEXTJS.md)
+ - [Metabase Integration](https://github.com/idrissbado/agentic-ai/blob/master/OneDrive%20-%20BIZAO/Pictures/crud/INTEGRATION_METABASE.md)
+ - [Looker Integration](https://github.com/idrissbado/agentic-ai/blob/master/OneDrive%20-%20BIZAO/Pictures/crud/INTEGRATION_LOOKER.md)
 
 **Note:** PyPI only displays this README. Documentation files (like integration guides) are not directly served by PyPI. All documentation links above point to GitHub and will always work. If you click a link that starts with `https://pypi.org/...`, it will result in a 404 error. Always use the GitHub links in this README for full documentation.
 

@@ -5,12 +5,12 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name='agentic-dashboard-ai',
-    version='0.1.0',
+    version='0.1.3',
     description='Autonomous BI dashboard agent for plug-and-play analytics and Power BI integration',
     author='Idriss Bado',
     author_email='your.email@example.com',
-    packages=find_packages(where='src'),
-    package_dir={'': 'src'},
+    packages=find_packages(where='src') + find_packages(where='scientist_ai'),
+    package_dir={'': 'src', 'scientist_ai': 'scientist_ai'},
     install_requires=[
         'pandas',
         'matplotlib',
@@ -27,7 +27,7 @@ setup(
     ],
     entry_points={
         'console_scripts': [
-            'agentic-dashboard-ai=main:main',
+            'agentic-dashboard-ai=src.dashboard_agent:main',
         ],
     },
     long_description=long_description,

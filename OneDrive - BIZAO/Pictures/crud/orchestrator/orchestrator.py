@@ -20,11 +20,12 @@ class Orchestrator:
         data = self.data.extract(source)
         analysis = self.analytics.analyze(data)
         qa = self.qa.check(data)
-        viz = self.visualization.visualize(data)
+        # Visualization expects a file path, but analytics/qa expect DataFrame
+        viz = self.visualization.visualize(source)
         integration = self.integration.integrate(platform)
         return {
             "plan": plan,
-            "data": data,
+            "data": str(data) if not hasattr(data, 'to_dict') else data.head().to_dict(),
             "analysis": analysis,
             "qa": qa,
             "viz": viz,

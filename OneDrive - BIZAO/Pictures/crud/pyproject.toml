@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agentic-dashboard-ai"
-version = "0.1.0"
+version = "0.1.3"
 description = "Autonomous BI dashboard agent for plug-and-play analytics and Power BI integration"
 authors = [
     {name = "Idriss Bado", email = "your.email@example.com"}
