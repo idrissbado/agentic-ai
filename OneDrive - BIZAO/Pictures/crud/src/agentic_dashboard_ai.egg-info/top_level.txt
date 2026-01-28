@@ -1,3 +1,1 @@
-main
-dashboard_agent
-utils
+agentic_dashboard_ai

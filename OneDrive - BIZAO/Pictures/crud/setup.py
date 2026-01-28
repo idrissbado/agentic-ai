@@ -5,7 +5,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name='agentic-dashboard-ai',
-    version='0.1.3',
+    version='0.1.4',
     description='Autonomous BI dashboard agent for plug-and-play analytics and Power BI integration',
     author='Idriss Bado',
     author_email='your.email@example.com',
